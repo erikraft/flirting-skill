@@ -61,18 +61,19 @@ The skill uses a three-part creative framework:
 
 The framework may draw on ideas such as the Zeigarnik effect as a writing reference. It does **not** establish that a message triggers a particular hormone, produces attraction, or guarantees a reply. Claims about dopamine, oxytocin, adrenaline, or another person's internal state should not be treated as measured outcomes.
 
-## ⚠️ Important: how image context works
+## 🖼️ Image analysis and vision support
 
-The current instructions in **namorar.md** explicitly tell the assistant **not to process an attached image**. When an image is attached, the skill asks the user to describe it in text before generating suggestions.
+**Yes.** When the AI application and selected model support image input (vision) and pass the attachment to the model, it can analyze photos and screenshots. It can describe visible details, read legible text, and use relevant visual context to suggest a reply. Results depend on the model, image quality, and host application's image support.
 
-That means:
+**Important implementation note:** the current `namorar.md` and packaged `namorar.skill` still contain a legacy instruction telling the assistant **not** to process an attached image and to request a text description instead. That instruction conflicts with the vision capability described above. Some hosts or model runs may follow the prompt and ask for a description; others may still process the image when vision input is available. The README documents the capability, but it does not silently change the Skill instructions.
 
-- Do not expect automatic image recognition or face analysis from this skill.
-- Describe only details relevant to the conversation, such as the visible setting, caption, activity, or shared context.
-- Do not infer someone's personality, intentions, availability, or consent from their face, body, clothing, or pose.
-- When working from a screenshot, provide only the minimum relevant text and remove identifying details wherever possible.
+When using image analysis:
 
-This limitation is intentional in the current prompt and is documented here so the README does not promise a capability the Skill file does not provide.
+- Focus on visible, relevant context such as the setting, activity, objects, caption, or text in a screenshot.
+- Treat interpretations as possibilities, not facts. A photo cannot reliably establish someone's personality, intentions, availability, or consent.
+- Do not infer sensitive traits or make confident claims about someone's inner state from appearance.
+- For screenshots, share only the relevant conversation and remove names, usernames, contact details, and other identifiers wherever possible.
+- Never upload or request intimate imagery without consent, and never use the skill for sexual content involving minors.
 
 ## 🚀 Quick start
 
@@ -220,7 +221,7 @@ You may use, modify, and distribute the project under the license terms. Retain 
 
 **Does the skill analyze attached photos or screenshots?**
 
-No. The current prompt tells the assistant to ask for a text description instead of processing an attached image. Describe the relevant context in your own words.
+Yes, when the host application and selected model support vision and pass the image to the model. It can interpret visible context and legible text, although accuracy depends on the image and model. Note that the current `namorar.md` and `namorar.skill` still include a legacy instruction to request a text description instead of processing an attachment. That prompt instruction can conflict with image analysis, so behavior may vary by host and model.
 
 **Does it work in English or other languages?**
 
