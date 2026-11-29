@@ -24,6 +24,7 @@ The goal is not to make someone chase, feel insecure, or respond against their w
 - **Building connection:** ask thoughtful questions and show interest without turning the chat into an interview.
 - **Established relationships:** suggest affectionate, playful, and context-aware messages.
 - **Finding your tone:** offer options that can be adapted to the user's language, personality, and situation.
+- **Three response angles:** the current prompt returns one message for each of the curiosity, connection, and playfulness phases, each with a brief rationale.
 
 The project retains its two operating modes:
 
@@ -45,6 +46,8 @@ The intended voice combines:
 3. **Composure:** show interest without overexplaining, demanding attention, or pretending to be someone else.
 4. **Empathy:** pay attention to the other person's comfort and response.
 5. **Reciprocity:** let the conversation develop only when both people are participating.
+
+The current prompt returns one short message for each phase, with a brief rationale. It also includes nine optional conversation questions; use them naturally, never as an interrogation checklist.
 
 The skill uses a three-part creative framework:
 
@@ -150,7 +153,7 @@ The skill is not a legal tool. The links below are a practical starting point fo
 | [Federal Constitution — Article 5, item X](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm) | Protects intimacy, private life, honor, and image. |
 | [Civil Code — Law 10.406/2002](https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm) | Includes personality rights and protections relating to image and private life (including Articles 20 and 21). |
 | [General Data Protection Law — LGPD, Law 13.709/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm) | Regulates personal-data processing in contexts covered by the law, including digital processing. |
-| [Penal Code — Decree-Law 2.848/1940](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm) | Includes stalking (Article 147-A), psychological violence against women (Article 147-B), sexual harassment in a hierarchical/work-related context (Article 216-A), sexual harassment by an unwanted sexual act / sexual importuning (Article 215-A), unauthorized intimate recording (Article 216-B), and disclosure of sexual/intimate material (Article 218-C). These provisions have specific legal elements; they are not interchangeable labels for every uncomfortable interaction. |
+| [Penal Code — Decree-Law 2.848/1940](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm) | Includes stalking (Article 147-A), psychological violence against women (Article 147-B), sexual harassment in a hierarchical/work-related context (Article 216-A), sexual importuning (Article 215-A), unauthorized intimate recording (Article 216-B), and disclosure of sexual/intimate material (Article 218-C). These provisions have specific legal elements; they are not interchangeable labels for every uncomfortable interaction. |
 | [Child and Adolescent Statute — ECA, Law 8.069/1990](https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm) | Establishes protections for children and adolescents, including against sexual exploitation and abusive sexual material. |
 
 The skill's adults-only rule is a **product and safety boundary**, not a claim that every country defines the age of consent in the same way. Brazilian law has specific rules for sexual acts involving people under 14 and separate protections for children and adolescents. Never use the skill to create or exchange sexual content involving anyone under 18.
