@@ -41,11 +41,13 @@ A good line is not a magic trick. The strongest messages are usually grounded in
 
 The intended voice combines:
 
-1. **Observation:** notice a relevant detail instead of inventing a personality profile.
+1. **Observation (desired voice):** describe details relevant to the conversation without treating appearance as evidence of personality. This is the README's recommended standard, not a complete description of the current prompt.
 2. **Subtle wit:** use light humor, a clever turn of phrase, or a playful question when the context welcomes it.
 3. **Composure:** show interest without overexplaining, demanding attention, or pretending to be someone else.
 4. **Empathy:** pay attention to the other person's comfort and response.
 5. **Reciprocity:** let the conversation develop only when both people are participating.
+
+**Implementation distinction:** the current `namorar.md` does not fully follow the observation standard above. It explicitly asks the assistant to analyze "personality micro-signals" from appearance—posture, gaze, and smile—and, during the Connection phase, to comment on a personality trait using a contrastive pattern such as "Sua [elemento] me faz pensar que você é [traço], mas...". These are instructions in the current Skill, not reliable ways to determine someone's personality. The README describes the desired, more cautious voice; it does not claim that the prompt already enforces that standard.
 
 The current prompt returns one short message for each phase, with a brief rationale. It also includes nine optional conversation questions; use them naturally, never as an interrogation checklist.
 
@@ -54,7 +56,7 @@ The skill uses a three-part creative framework:
 | Phase | Writing approach | Intended effect |
 |---|---|---|
 | **1. Curiosity** | A concise opening, an interesting question, or a light unfinished thought. | Give the other person an easy, natural reason to answer. |
-| **2. Connection** | A grounded observation or a thoughtful question. | Make the conversation feel personal and attentive. |
+| **2. Connection** | The current prompt asks for a personality comment using a contrastive trait. The safer recommended approach is a concrete detail or an open question. | Keep the exchange personal without presenting a guess as fact. |
 | **3. Playfulness** | A humorous reinterpretation or gentle tease that fits the context. | Add personality without crossing boundaries. |
 
 The framework may draw on ideas such as the Zeigarnik effect as a writing reference. It does **not** establish that a message triggers a particular hormone, produces attraction, or guarantees a reply. Claims about dopamine, oxytocin, adrenaline, or another person's internal state should not be treated as measured outcomes.
