@@ -1,4 +1,4 @@
-# 💬 /namorar — A Context-Aware Flirting & Relationship Skill
+# 💋｜/namorar — A Context-Aware Flirting & Relationship Skill
 
 A conversational AI skill for people who want to start better conversations, reply to social posts, keep a chat flowing, or bring more playfulness into an established relationship.
 
